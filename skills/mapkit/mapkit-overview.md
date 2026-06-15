@@ -3,7 +3,7 @@ title: MapKit
 source: https://developer.apple.com/documentation/mapkit
 source_kind: apple-docc
 source_json: https://developer.apple.com/tutorials/data/index/mapkit
-timestamp: 2026-05-25T06:52:05.030Z
+timestamp: 2026-06-15T07:08:50.774Z
 ---
 
 **Navigation:** [MapKit](/documentation/mapkit)
@@ -1936,6 +1936,19 @@ timestamp: 2026-05-25T06:52:05.030Z
 - [static let kayaking: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/kayaking)
 - [static let surfing: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/surfing)
 - [static let swimming: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/swimming)
+#### Type Properties
+
+- [static let airportTerminal: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/airportterminal)
+- [static let automotiveDealership: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/automotivedealership)
+- [static let commercialVehicleDealership: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/commercialvehicledealership)
+- [static let informationBooth: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/informationbooth)
+- [static let motorbikeDealership: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/motorbikedealership)
+- [static let picnicArea: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/picnicarea)
+- [static let rangerStation: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/rangerstation)
+- [static let restArea: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/restarea)
+- [static let scenicView: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/scenicview)
+- [static let ticketOffice: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/ticketoffice)
+- [static let visitorCenter: MKPointOfInterestCategory](/documentation/mapkit/mkpointofinterestcategory/visitorcenter)
 
 ### Static map snapshots
 
@@ -2158,11 +2171,7 @@ timestamp: 2026-05-25T06:52:05.030Z
 #### Initializers
 
 - [init<SelectedValue, C>(bounds: MapCameraBounds?, interactionModes: MapInteractionModes, selection: Binding<SelectedValue?>, scope: Namespace.ID?, content: () -> C)](/documentation/mapkit/map/init(bounds:interactionmodes:selection:scope:content:)-335qt)
-- [init(coordinateRegion: Binding<MKCoordinateRegion>, interactionModes: MapInteractionModes, showsUserLocation: Bool, userTrackingMode: Binding<MapUserTrackingMode>?)](/documentation/mapkit/map/init(coordinateregion:interactionmodes:showsuserlocation:usertrackingmode:))
-- [init<Items, Annotation>(coordinateRegion: Binding<MKCoordinateRegion>, interactionModes: MapInteractionModes, showsUserLocation: Bool, userTrackingMode: Binding<MapUserTrackingMode>?, annotationItems: Items, annotationContent: (Items.Element) -> Annotation)](/documentation/mapkit/map/init(coordinateregion:interactionmodes:showsuserlocation:usertrackingmode:annotationitems:annotationcontent:))
 - [init<SelectedValue, C>(initialPosition: MapCameraPosition, bounds: MapCameraBounds?, interactionModes: MapInteractionModes, selection: Binding<SelectedValue?>, scope: Namespace.ID?, content: () -> C)](/documentation/mapkit/map/init(initialposition:bounds:interactionmodes:selection:scope:content:)-2u4ry)
-- [init(mapRect: Binding<MKMapRect>, interactionModes: MapInteractionModes, showsUserLocation: Bool, userTrackingMode: Binding<MapUserTrackingMode>?)](/documentation/mapkit/map/init(maprect:interactionmodes:showsuserlocation:usertrackingmode:))
-- [init<Items, Annotation>(mapRect: Binding<MKMapRect>, interactionModes: MapInteractionModes, showsUserLocation: Bool, userTrackingMode: Binding<MapUserTrackingMode>?, annotationItems: Items, annotationContent: (Items.Element) -> Annotation)](/documentation/mapkit/map/init(maprect:interactionmodes:showsuserlocation:usertrackingmode:annotationitems:annotationcontent:))
 - [init<SelectedValue, C>(position: Binding<MapCameraPosition>, bounds: MapCameraBounds?, interactionModes: MapInteractionModes, selection: Binding<SelectedValue?>, scope: Namespace.ID?, content: () -> C)](/documentation/mapkit/map/init(position:bounds:interactionmodes:selection:scope:content:)-96bhq)
 
 - [MapStyle](/documentation/mapkit/mapstyle)

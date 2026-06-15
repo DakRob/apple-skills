@@ -4,7 +4,7 @@ description: A mechanism to interface between synchronous and asynchronous code,
 source: https://developer.apple.com/documentation/swift/checkedcontinuation
 source_kind: apple-docc
 source_json: https://developer.apple.com/tutorials/data/documentation/swift/checkedcontinuation.json
-timestamp: 2026-04-14T13:14:32.266Z
+timestamp: 2026-06-15T07:08:50.861Z
 ---
 
 **Navigation:** [Swift](/documentation/swift)
@@ -50,12 +50,12 @@ Resuming from a continuation more than once is undefined behavior. Never resumin
 
 ## Continuations
 
-- [withCheckedContinuation(isolation:function:_:)](/documentation/swift/withcheckedcontinuation(isolation:function:_:)) Invokes the passed in closure with a checked continuation for the current task.
-- [withCheckedThrowingContinuation(isolation:function:_:)](/documentation/swift/withcheckedthrowingcontinuation(isolation:function:_:)) Invokes the passed in closure with a checked continuation for the current task.
+- [withCheckedContinuation(isolation:function:_:)](/documentation/swift/withcheckedcontinuation(isolation:function:_:)) Source-compatibility overload; replaced by [withCheckedContinuation(function:_:)](/documentation/swift/withcheckedcontinuation(function:_:)).
+- [withCheckedThrowingContinuation(isolation:function:_:)](/documentation/swift/withcheckedthrowingcontinuation(isolation:function:_:)) Source-compatibility overload; replaced by `withCheckedThrowingContinuation(function:_:)`.
 - [UnsafeContinuation](/documentation/swift/unsafecontinuation) A mechanism to interface between synchronous and asynchronous code, without correctness checking.
-- [withUnsafeContinuation(isolation:_:)](/documentation/swift/withunsafecontinuation(isolation:_:)) Invokes the passed in closure with a unsafe continuation for the current task.
+- [withUnsafeContinuation(isolation:_:)](/documentation/swift/withunsafecontinuation(isolation:_:)) Source-compatibility overload; replaced by [withUnsafeContinuation(_:)](/documentation/swift/withunsafecontinuation(_:)).
 - [UnsafeThrowingContinuation](/documentation/swift/unsafethrowingcontinuation)
-- [withUnsafeThrowingContinuation(isolation:_:)](/documentation/swift/withunsafethrowingcontinuation(isolation:_:)) Invokes the passed in closure with a unsafe continuation for the current task.
+- [withUnsafeThrowingContinuation(isolation:_:)](/documentation/swift/withunsafethrowingcontinuation(isolation:_:)) Source-compatibility overload; replaced by `withUnsafeThrowingContinuation(_:)`.
 
 ---
 

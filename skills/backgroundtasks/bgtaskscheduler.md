@@ -4,7 +4,7 @@ description: A class for scheduling tasks that add background support to your ap
 source: https://developer.apple.com/documentation/backgroundtasks/bgtaskscheduler
 source_kind: apple-docc
 source_json: https://developer.apple.com/tutorials/data/documentation/backgroundtasks/bgtaskscheduler.json
-timestamp: 2026-04-14T13:14:09.366Z
+timestamp: 2026-06-15T07:08:49.932Z
 ---
 
 **Navigation:** [BackgroundTasks](/documentation/backgroundtasks)
@@ -13,7 +13,7 @@ timestamp: 2026-04-14T13:14:09.366Z
 
 # BGTaskScheduler
 
-**Available on:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.1+, tvOS 13.0+, visionOS 1.0+
+**Available on:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.1+, tvOS 13.0+, visionOS 1.0+, watchOS 26.0+
 
 > A class for scheduling tasks that add background support to your app’s most critical work.
 
@@ -68,6 +68,10 @@ Background tasks give your app a way to run code even when the app is suspended:
 - [BGTaskScheduler.Error](/documentation/backgroundtasks/bgtaskscheduler/error) The Errors for the `BGTaskSchedulerError` domain.
 - [BGTaskScheduler.Error.Code](/documentation/backgroundtasks/bgtaskscheduler/error/code) An enumeration of the task scheduling errors.
 - [errorDomain](/documentation/backgroundtasks/bgtaskscheduler/errordomain) The background tasks error domain as a string.
+
+## Instance Methods
+
+- [submitTaskRequest(_:completionHandler:)](/documentation/backgroundtasks/bgtaskscheduler/submittaskrequest(_:completionhandler:)) Submits a background task request to be scheduled with a completion handler.
 
 ## Essentials
 

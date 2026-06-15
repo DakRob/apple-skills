@@ -4,7 +4,7 @@ description: The access point for all data managed by HealthKit.
 source: https://developer.apple.com/documentation/healthkit/hkhealthstore
 source_kind: apple-docc
 source_json: https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore.json
-timestamp: 2026-04-14T13:14:11.093Z
+timestamp: 2026-06-15T07:08:50.132Z
 ---
 
 **Navigation:** [HealthKit](/documentation/healthkit)
@@ -82,6 +82,7 @@ For more information, see [Setting up HealthKit](/documentation/healthkit/settin
 ## Accessing the preferred units
 
 - [preferredUnits(for:completion:)](/documentation/healthkit/hkhealthstore/preferredunits(for:completion:)) Returns the user’s preferred units for the given quantity types.
+- [preferredWorkoutZoneConfiguration(for:)](/documentation/healthkit/hkhealthstore/preferredworkoutzoneconfiguration(for:)) Returns someone’s preferred zone configuration for the specified quantity type.
 - [HKUserPreferencesDidChange](/documentation/Foundation/NSNotification/Name-swift.struct/HKUserPreferencesDidChange) Notifies observers whenever the user changes his or her preferred units.
 
 ## Managing background delivery

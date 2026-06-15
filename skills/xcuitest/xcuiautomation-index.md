@@ -3,7 +3,7 @@ title: XCUIAutomation
 source: https://developer.apple.com/documentation/xcuiautomation
 source_kind: apple-docc
 source_json: https://developer.apple.com/tutorials/data/index/xcuiautomation
-timestamp: 2026-05-25T06:52:05.722Z
+timestamp: 2026-06-15T07:08:51.547Z
 ---
 
 **Navigation:** [XCUIAutomation](/documentation/xcuiautomation)
@@ -789,6 +789,9 @@ timestamp: 2026-05-25T06:52:05.722Z
 ### Deprecated
 
 - [init()](/documentation/xcuiautomation/xcuidevice/init())
+### Instance Properties
+
+- [var voiceOverService: XCUIVoiceOverService](/documentation/xcuiautomation/xcuidevice/voiceoverservice)
 
 - [XCUISystem](/documentation/xcuiautomation/xcuisystem)
 ### Opening items in applications by URL
@@ -816,28 +819,79 @@ timestamp: 2026-05-25T06:52:05.722Z
 - [XCUIRemoteButton](/documentation/xcuiautomation/xcuiremote/button)
 #### Remote buttons
 
-- [case up](/documentation/xcuiautomation/xcuiremotebutton/up)
-- [case down](/documentation/xcuiautomation/xcuiremotebutton/down)
-- [case left](/documentation/xcuiautomation/xcuiremotebutton/left)
-- [case right](/documentation/xcuiautomation/xcuiremotebutton/right)
-- [case select](/documentation/xcuiautomation/xcuiremotebutton/select)
-- [case menu](/documentation/xcuiautomation/xcuiremotebutton/menu)
-- [case playPause](/documentation/xcuiautomation/xcuiremotebutton/playpause)
-- [case home](/documentation/xcuiautomation/xcuiremotebutton/home)
-- [case pageUp](/documentation/xcuiautomation/xcuiremotebutton/pageup)
-- [case pageDown](/documentation/xcuiautomation/xcuiremotebutton/pagedown)
-- [case guide](/documentation/xcuiautomation/xcuiremotebutton/guide)
-- [case fourColors](/documentation/xcuiautomation/xcuiremotebutton/fourcolors)
-- [case oneTwoThree](/documentation/xcuiautomation/xcuiremotebutton/onetwothree)
-- [case tvProvider](/documentation/xcuiautomation/xcuiremotebutton/tvprovider)
+- [case up](/documentation/xcuiautomation/xcuiremote/button/up)
+- [case down](/documentation/xcuiautomation/xcuiremote/button/down)
+- [case left](/documentation/xcuiautomation/xcuiremote/button/left)
+- [case right](/documentation/xcuiautomation/xcuiremote/button/right)
+- [case select](/documentation/xcuiautomation/xcuiremote/button/select)
+- [case menu](/documentation/xcuiautomation/xcuiremote/button/menu)
+- [case playPause](/documentation/xcuiautomation/xcuiremote/button/playpause)
+- [case home](/documentation/xcuiautomation/xcuiremote/button/home)
+- [case pageUp](/documentation/xcuiautomation/xcuiremote/button/pageup)
+- [case pageDown](/documentation/xcuiautomation/xcuiremote/button/pagedown)
+- [case guide](/documentation/xcuiautomation/xcuiremote/button/guide)
+- [case fourColors](/documentation/xcuiautomation/xcuiremote/button/fourcolors)
+- [case oneTwoThree](/documentation/xcuiautomation/xcuiremote/button/onetwothree)
+- [case tvProvider](/documentation/xcuiautomation/xcuiremote/button/tvprovider)
 #### Initializers
 
-- [init?(rawValue: UInt)](/documentation/xcuiautomation/xcuiremotebutton/init(rawvalue:))
+- [init?(rawValue: UInt)](/documentation/xcuiautomation/xcuiremote/button/init(rawvalue:))
 
 
 ## UI testing availability
 
 - [var XCUI_UI_TESTING_AVAILABLE: Int32](/documentation/xcuiautomation/xcui_ui_testing_available)
+## Classes
+
+- [XCUIVoiceOverService](/documentation/xcuiautomation/xcuivoiceoverservice)
+### Classes
+
+- [XCUIVoiceOverService.Output](/documentation/xcuiautomation/xcuivoiceoverservice/output)
+#### Instance Properties
+
+- [var utterance: String](/documentation/xcuiautomation/xcuivoiceoverservice/output/utterance)
+
+### Structures
+
+- [XCUIVoiceOverService.Error](/documentation/xcuiautomation/xcuivoiceoverservice/error)
+#### Type Properties
+
+- [static var errorDomain: String](/documentation/xcuiautomation/xcuivoiceoverservice/error/errordomain)
+- [static var failedToStart: XCUIVoiceOverService.Error.Code](/documentation/xcuiautomation/xcuivoiceoverservice/error/failedtostart)
+- [static var failedToStop: XCUIVoiceOverService.Error.Code](/documentation/xcuiautomation/xcuivoiceoverservice/error/failedtostop)
+- [static var noSpeech: XCUIVoiceOverService.Error.Code](/documentation/xcuiautomation/xcuivoiceoverservice/error/nospeech)
+- [static var notRunning: XCUIVoiceOverService.Error.Code](/documentation/xcuiautomation/xcuivoiceoverservice/error/notrunning)
+#### Enumerations
+
+- [XCUIVoiceOverService.Error.Code](/documentation/xcuiautomation/xcuivoiceoverservice/error/code)
+##### Enumeration Cases
+
+- [case failedToStart](/documentation/xcuiautomation/xcuivoiceoverservice/error/code/failedtostart)
+- [case failedToStop](/documentation/xcuiautomation/xcuivoiceoverservice/error/code/failedtostop)
+- [case noSpeech](/documentation/xcuiautomation/xcuivoiceoverservice/error/code/nospeech)
+- [case notRunning](/documentation/xcuiautomation/xcuivoiceoverservice/error/code/notrunning)
+##### Initializers
+
+- [init?(rawValue: Int)](/documentation/xcuiautomation/xcuivoiceoverservice/error/code/init(rawvalue:))
+
+
+### Instance Properties
+
+- [var debugDescription: String](/documentation/xcuiautomation/xcuivoiceoverservice/debugdescription)
+- [var isEnabled: Bool](/documentation/xcuiautomation/xcuivoiceoverservice/isenabled)
+### Instance Methods
+
+- [func currentSpeech() throws -> XCUIVoiceOverService.Output](/documentation/xcuiautomation/xcuivoiceoverservice/currentspeech())
+- [func disable() throws](/documentation/xcuiautomation/xcuivoiceoverservice/disable())
+- [func enable() throws](/documentation/xcuiautomation/xcuivoiceoverservice/enable())
+- [func moveBackward() throws -> XCUIVoiceOverService.Output](/documentation/xcuiautomation/xcuivoiceoverservice/movebackward())
+- [func moveForward() throws -> XCUIVoiceOverService.Output](/documentation/xcuiautomation/xcuivoiceoverservice/moveforward())
+- [func moveIn() throws -> XCUIVoiceOverService.Output](/documentation/xcuiautomation/xcuivoiceoverservice/movein())
+- [func moveOut() throws -> XCUIVoiceOverService.Output](/documentation/xcuiautomation/xcuivoiceoverservice/moveout())
+
+## Variables
+
+- [let XCUIVoiceOverServiceErrorDomain: String](/documentation/xcuiautomation/xcuivoiceoverserviceerrordomain)
 
 ---
 

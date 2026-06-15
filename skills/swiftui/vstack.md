@@ -4,7 +4,7 @@ description: A view that arranges its subviews in a vertical line.
 source: https://developer.apple.com/documentation/swiftui/vstack
 source_kind: apple-docc
 source_json: https://developer.apple.com/tutorials/data/documentation/swiftui/vstack.json
-timestamp: 2026-04-14T13:14:45.896Z
+timestamp: 2026-06-15T07:08:51.220Z
 ---
 
 **Navigation:** [SwiftUI](/documentation/swiftui)
@@ -18,7 +18,7 @@ timestamp: 2026-04-14T13:14:45.896Z
 > A view that arranges its subviews in a vertical line.
 
 ```swift
-@frozen struct VStack<Content> where Content : View
+@frozen nonisolated struct VStack<Content> where Content : View
 ```
 
 ## Overview
